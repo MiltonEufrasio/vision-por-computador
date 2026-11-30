@@ -1,0 +1,12 @@
+﻿__pycache__/
+*.pyc
+venv/
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.bbl
+*.blg
+reto4_ssim_replicas.csv
+reto1_experimento_tamano.csv
+reto1_experimento_tamano.png
