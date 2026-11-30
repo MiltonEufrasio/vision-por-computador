@@ -13,7 +13,7 @@ Además se documentan dos hallazgos: la brecha de dominio del detector en escena
 
 | Carpeta / archivo | Descripción |
 |---|---|
-| `articulo_guia3.tex`, `articulo_guia3.pdf` | Artículo (plantilla IEEEtran; compilar con pdfLaTeX) |
+| `articulo_guia3.pdf` | Artículo en formato IEEE |
 | `notebooks/Colab0_Wheel_Detectron2.ipynb` | Compila Detectron2 una sola vez y guarda el *wheel* en Drive |
 | `notebooks/Colab1_Deteccion.ipynb` | Reto 1, ejecutado |
 | `notebooks/Colab2_Metricas.ipynb` | Reto 2, ejecutado |
