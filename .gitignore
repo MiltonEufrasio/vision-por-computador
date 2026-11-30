@@ -25,3 +25,12 @@ yolov8*.pt
 yolo26*.pt
 runs/
 datasets/
+
+# Videos, datos y artefactos pesados (los notebooks los descargan o regeneran)
+*.mp4
+*.zip
+*.whl
+*.pkl
+visdrone_seq/
+VisDrone2019-MOT-val/
+wheels/

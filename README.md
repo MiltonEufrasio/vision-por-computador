@@ -13,6 +13,7 @@ de sistemas de SLAM visual-inercial (VI-SLAM).
 |---|---|
 | [`ejercicio-1/`](ejercicio-1/) | Visión clásica: representación matricial, convoluciones, segmentación por color y filtrado de ruido |
 | [`ejercicio-2/`](ejercicio-2/) | Aprendizaje automático y profundo: Cats&Dogs, 3Scenes y detección aérea en VisDrone con diseño factorial |
+| [`ejercicio-3/`](ejercicio-3/) | Detección de objetos, métricas y tracking multiobjeto: IoU, NMS, YOLO, DETR, Faster R-CNN, mAP, Kalman, SORT y DeepSORT |
 
 ## Uso de inteligencia artificial
 
